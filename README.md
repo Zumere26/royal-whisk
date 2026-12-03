@@ -61,19 +61,10 @@ No build tools are needed.
 1. Download or clone the repository.
 2. Open `index.html` in any modern web browser.
 
-## Viewing it online (GitHub Pages)
-
-1. Push the project to GitHub.
-2. Open the repository's **Settings → Pages**.
-3. Under **Build and deployment**, set **Source** to *Deploy from a branch*.
-4. Choose the `main` branch and the `/ (root)` folder, then click **Save**.
-5. After a minute or two the site will be live at
-   `https://<your-username>.github.io/<repository-name>/`
-
 ## Contact
 
-- WhatsApp: 078 040 4846
-- Email: princessdamane275@gmail.com
+- WhatsApp: 0797937466
+- Email: zhledamane@gmail.com
 - Location: Thaba Nchu, 10 Garona Military Village (next to Bartimea School for the Blind & Deaf)
 
 ## Credits
